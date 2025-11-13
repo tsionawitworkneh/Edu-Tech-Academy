@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -12,13 +13,17 @@
   <!-- Custom CSS -->
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
 
   <!-- Navbar -->
- <nav class="navbar navbar-expand-lg navbar-dark sticky-top ">
-    <div class="container">
-      <a class="navbar-brand fw-bold " href="index.html">EduTech Academy</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top ">
+    <div class="container px-3 px-lg-4">
+      <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+        <i class="fa-solid fa-graduation-cap fs-4"></i>
+        <span>EduTech Academy</span>
+      </a>
+      <button class="navbar-toggler ms-auto align-items-center justify-content-center" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
         <span class="navbar-toggler-icon"></span>
       </button>
 
@@ -28,13 +33,6 @@
           <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
           <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
           <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-          <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Get Started</a>
-            <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="#">Login</a></li>
-              <li><a class="dropdown-item" href="#">Sign up</a></li>
-            </ul>
-          </li>
         </ul>
       </div>
     </div>
@@ -42,12 +40,35 @@
 
 
   <!-- Search Bar -->
-  <section class="search-section py-4 text-center">
-    <h2 class="fw-bold fade-in pb-10">Explore Our Courses</h2>
+  <section class="search-section py-4">
     <div class="container">
-      <form class="search-form d-flex justify-content-center">
-        <input class="form-control me-2" type="search" placeholder="Search for courses..." aria-label="Search" />
-        <button class="btn btn-accent" type="submit">Search</button>
+      <div class="row justify-content-center text-center">
+        <div class="col-lg-8">
+          <h2 class="fw-bold fade-in pb-2">Explore Our Courses</h2>
+          <p class="text-muted mb-4">Search by keywords or filter by category to find your next learning path.</p>
+        </div>
+      </div>
+      <form class="row g-2 g-md-3 align-items-center justify-content-center">
+        <div class="col-12 col-md-6 col-lg-5">
+          <label for="course-search" class="visually-hidden">Search courses</label>
+          <input type="search" id="course-search" class="form-control form-control-lg"
+            placeholder="Search for a course..." />
+        </div>
+        <div class="col-12 col-md-4 col-lg-3">
+          <label for="course-category" class="visually-hidden">Course category</label>
+          <select id="course-category" class="form-select form-select-lg">
+            <option selected>All Categories</option>
+            <option>Technology</option>
+            <option>Data & Analytics</option>
+            <option>Design</option>
+            <option>Business</option>
+          </select>
+        </div>
+        <div class="col-12 col-md-auto">
+          <button type="submit" class="btn btn-accent btn-lg w-100 w-md-auto ">
+            <i class="fa-solid fa-magnifying-glass me-2"></i>Search
+          </button>
+        </div>
       </form>
     </div>
   </section>
@@ -59,7 +80,8 @@
         <!-- Card 1 -->
         <div class="col-md-4 fade-in-up">
           <div class="card course-card h-100">
-            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c" class="card-img-top" alt="Web Development">
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c" class="card-img-top"
+              alt="Web Development">
             <div class="card-body">
               <h5 class="card-title">Web Development</h5>
               <p class="card-text">Master HTML, CSS, and JavaScript to build interactive and modern websites.</p>
@@ -71,7 +93,8 @@
         <!-- Card 2 -->
         <div class="col-md-4 fade-in-up delay-1">
           <div class="card course-card h-100">
-            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" class="card-img-top" alt="Data Science">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" class="card-img-top"
+              alt="Data Science">
             <div class="card-body">
               <h5 class="card-title">Data Science</h5>
               <p class="card-text">Learn Python, Pandas, and visualization techniques to uncover data insights.</p>
@@ -83,7 +106,8 @@
         <!-- Card 3 -->
         <div class="col-md-4 fade-in-up delay-2">
           <div class="card course-card h-100">
-            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" class="card-img-top" alt="AI & Machine Learning">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" class="card-img-top"
+              alt="AI & Machine Learning">
             <div class="card-body">
               <h5 class="card-title">AI & Machine Learning</h5>
               <p class="card-text">Understand neural networks and predictive modeling with hands-on projects.</p>
@@ -95,7 +119,8 @@
         <!-- Card 4 -->
         <div class="col-md-4 fade-in-up">
           <div class="card course-card h-100">
-            <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2" class="card-img-top" alt="Cyber Security">
+            <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2" class="card-img-top"
+              alt="Cyber Security">
             <div class="card-body">
               <h5 class="card-title">Cyber Security</h5>
               <p class="card-text">Protect digital assets and master ethical hacking principles to secure systems.</p>
@@ -107,7 +132,8 @@
         <!-- Card 5 -->
         <div class="col-md-4 fade-in-up delay-1">
           <div class="card course-card h-100">
-            <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0" class="card-img-top" alt="Business Analytics">
+            <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0" class="card-img-top"
+              alt="Business Analytics">
             <div class="card-body">
               <h5 class="card-title">Business Analytics</h5>
               <p class="card-text">Transform business data into strategic insights with real-world case studies.</p>
@@ -119,7 +145,8 @@
         <!-- Card 6 -->
         <div class="col-md-4 fade-in-up delay-2">
           <div class="card course-card h-100">
-            <img src="https://images.unsplash.com/photo-1607799279861-4dd421887fb3" class="card-img-top" alt="UI/UX Design">
+            <img src="https://images.unsplash.com/photo-1607799279861-4dd421887fb3" class="card-img-top"
+              alt="UI/UX Design">
             <div class="card-body">
               <h5 class="card-title">UI/UX Design</h5>
               <p class="card-text">Design intuitive user experiences and modern interfaces for digital products.</p>
@@ -132,12 +159,19 @@
   </section>
 
   <!-- Footer -->
-  <footer class="footer text-center py-4">
+  <footer class="footer py-4 text-center">
     <div class="container">
-      <p>&copy; 2025 EduTech Academy — All Rights Reserved</p>
+      <div class="mb-2">
+        <a href="#" class="text-white me-3"><i class="fab fa-facebook"></i></a>
+        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="text-white me-3"><i class="fab fa-linkedin"></i></a>
+        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+      </div>
+      <p class="mb-0">&copy; 2025 EduTech Academy. All Rights Reserved.</p>
     </div>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>
